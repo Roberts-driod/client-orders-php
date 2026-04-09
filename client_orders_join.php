@@ -39,10 +39,28 @@ try {
     }
     }
 
-    foreach($clients as $client){
-    print_r("finally --->" . "\n");
-    print_r($client);
+    foreach($clients as  $client){
+
+
+        echo "<h2>" . $client['name'] . "</h2>";
+
+        echo "Orders:<br>";
+
+    foreach($client['orders'] as $order){
+    
+    if(!empty($order['order_id'])){
+    print_r($order['order_id']);
+    } else {
+        echo("This client doesnt have order");
     }
+
+    }
+
+
+    }
+
+    echo("\n");
+
 
 //    print_r($clients);
 
